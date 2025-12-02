@@ -1,0 +1,4 @@
+[libraries]
+mockito-core = { group = "org.mockito", name = "mockito-core", version = "5.20.0" }
+jackson-xml = { group = "tools.jackson.dataformat", name = "jackson-dataformat-xml", version = "3.0.3" }
+postgresql = { group = "org.postgresql", name = "postgresql", version = "42.7.8"}
